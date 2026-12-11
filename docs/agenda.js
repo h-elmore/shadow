@@ -3,7 +3,7 @@ const labAgenda = [
   {
     dates: "December 7–13, 2026",
     title: "Getting started with electrophysiology",
-    status: "Training",
+    status: "Orientation",
     tasks: [
       "Make electrically isolating wells.",
       "Insert steel pin electrodes.",
@@ -22,15 +22,32 @@ const labAgenda = [
   },
   {
     dates: "December 14–20, 2026",
-    title: "Open week",
-    status: "Unscheduled",
-    tasks: [], readings: [], videos: []
+    title: "Understanding the basics of neuronal excitability",
+    status: "Reading Week",
+    tasks: [], 
+    readings: [
+      { title: "Chapter 9 · Membrane Potential and Passive Electrical Properties", url: "readings/pns_ch9_reading.pdf" },
+      { title: "Chapter 10 · The Action Potential", url: "readings/pns_ch10_reading.pdf" }
+    ],
+    videos: [] 
   },
   {
     dates: "December 21–27, 2026",
     title: "Break",
     status: "Break",
     tasks: [], readings: [], videos: []
+  },
+  {
+    dates: "January TBD, 2026",
+    title: "Getting aquinted with electrophysiological recordings",
+    status: "Orientation + Training",
+    tasks: [
+      "Continue practice making electrically isolating wells.",
+      "Insert steel pin electrodes.",
+      "Learn what the electrical recording equipment does.",
+      "Meet with Alice/Gwen for a lab chore orientation.",
+    ], 
+    readings: [], videos: []
   }
 ];
 
