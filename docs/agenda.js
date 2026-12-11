@@ -6,8 +6,6 @@ const labAgenda = [
     status: "Orientation",
     tasks: [
       "Make electrically isolating wells.",
-      "Insert steel pin electrodes.",
-      "Learn what the electrical recording equipment does.",
       "Read the fundamentals of action potentials and electrophysiological recordings.",
       "Plan journal club and the recording schedule for next semester."
     ],
