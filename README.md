@@ -26,4 +26,6 @@ The two PDFs are served from `docs/readings/`. Public GitHub Pages deployment wi
 - **Journal article:** Add `{ title: "Article title", url: "https://doi.org/…"}` to that same array. Prefer an open-access link for mentees without library access.
 - **YouTube video:** Add `{ title: "Video title", url: "https://youtu.be/VIDEO_ID" }` to that week's `videos` array. A standard YouTube watch link also works. The site shows both an embedded player and a watch link.
 
+- **Podcast:** Add a `podcasts` array to the week, for example `podcasts: [{ title: "Episode title", url: "https://example.com/episode" }]`. Link to the publisher’s episode page so mentees can listen there. Podcasts appear in the week and in the resource shelf.
+
 Only place files you’re comfortable sharing publicly in this public repository.

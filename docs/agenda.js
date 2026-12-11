@@ -38,8 +38,8 @@ const labAgenda = [
     tasks: [], readings: [], videos: []
   },
   {
-    dates: "January TBD, 2026",
-    title: "Getting aquinted with electrophysiological recordings",
+    dates: "January 2027 · Date TBD",
+    title: "Getting acquainted with electrophysiological recordings",
     status: "Orientation + Training",
     tasks: [
       "Continue practice making electrically isolating wells.",
@@ -47,7 +47,10 @@ const labAgenda = [
       "Learn what the electrical recording equipment does.",
       "Meet with Alice/Gwen for a lab chore orientation.",
     ], 
-    readings: [], videos: []
+    readings: [], videos: [],
+    podcasts: [
+      { title: "Eve Marder on the Crucial Resilience of Neurons", url: "https://www.quantamagazine.org/eve-marder-on-the-crucial-resilience-of-neurons-20210517/" }
+    ]
   }
 ];
 

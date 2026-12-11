@@ -30,6 +30,12 @@ function readingLinks(reading) {
   return links;
 }
 
+function podcastLink(episode) {
+  const link = element("a", episode.title);
+  link.href = episode.url;
+  return link;
+}
+
 function renderWeek(week) {
   const card = element("article", "", "week");
   const top = element("div", "", "week-meta");
@@ -53,6 +59,11 @@ function renderWeek(week) {
     link.href = "#videos";
     body.append(link);
   }
+  if (week.podcasts?.length) {
+    const list = element("ul");
+    addList(list, week.podcasts, podcastLink);
+    body.append(element("h4", "Podcasts"), list);
+  }
   card.append(top, body);
   return card;
 }
@@ -60,11 +71,17 @@ function renderWeek(week) {
 document.getElementById("weeks").append(...labAgenda.map(renderWeek));
 const uniqueReadings = new Map();
 const uniqueVideos = new Map();
+const uniquePodcasts = new Map();
 for (const week of labAgenda) {
   for (const reading of week.readings) uniqueReadings.set(reading.url, reading);
   for (const video of week.videos) uniqueVideos.set(video.url, video);
+  for (const episode of week.podcasts ?? []) uniquePodcasts.set(episode.url, episode);
 }
 addList(document.getElementById("readings"), uniqueReadings.values(), readingLinks);
+if (uniquePodcasts.size) {
+  addList(document.getElementById("podcasts"), uniquePodcasts.values(), podcastLink);
+  document.getElementById("podcasts-card").hidden = false;
+}
 for (const video of uniqueVideos.values()) {
   const wrapper = element("div", "", "video");
   const player = element("iframe");
